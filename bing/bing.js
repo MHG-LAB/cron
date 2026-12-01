@@ -1,1 +1,1 @@
-document.write("Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)")
+document.write("Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)")

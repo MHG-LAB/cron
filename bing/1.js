@@ -1,1 +1,1 @@
-document.write("Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)")
+document.write("The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)")

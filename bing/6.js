@@ -1,1 +1,1 @@
-document.write("Fiddlehead fern (© Reza Saputra/Getty Images)")
+document.write("Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)")

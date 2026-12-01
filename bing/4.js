@@ -1,1 +1,1 @@
-document.write("Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)")
+document.write("Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)")

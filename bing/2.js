@@ -1,1 +1,1 @@
-document.write("Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)")
+document.write("Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)")

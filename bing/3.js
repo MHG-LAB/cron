@@ -1,1 +1,1 @@
-document.write("Two wild tom turkeys (© davidsdodd/Getty Images)")
+document.write("Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)")

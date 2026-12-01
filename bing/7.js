@@ -1,1 +1,1 @@
-document.write("The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)")
+document.write("Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)")
