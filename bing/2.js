@@ -1,1 +1,1 @@
-document.write("Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)")
+document.write("The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)")

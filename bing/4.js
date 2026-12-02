@@ -1,1 +1,1 @@
-document.write("Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)")
+document.write("Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)")
