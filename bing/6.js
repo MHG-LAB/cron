@@ -1,1 +1,1 @@
-document.write("Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)")
+document.write("Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)")
