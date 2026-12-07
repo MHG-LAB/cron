@@ -1,1 +1,1 @@
-document.write("Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)")
+document.write("The historic city of Valletta, Malta (© RudyBalasko/Getty Images)")
