@@ -1,1 +1,1 @@
-document.write("Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)")
+document.write("Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)")

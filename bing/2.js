@@ -1,1 +1,1 @@
-document.write("Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)")
+document.write("Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)")

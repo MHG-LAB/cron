@@ -1,1 +1,1 @@
-document.write("The historic city of Valletta, Malta (© RudyBalasko/Getty Images)")
+document.write("Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)")
