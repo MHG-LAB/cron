@@ -1,1 +1,1 @@
-document.write("The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)")
+document.write("Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)")
