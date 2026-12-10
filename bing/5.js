@@ -1,1 +1,1 @@
-document.write("Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)")
+document.write("Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)")

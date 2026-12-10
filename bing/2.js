@@ -1,1 +1,1 @@
-document.write("Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)")
+document.write("Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)")

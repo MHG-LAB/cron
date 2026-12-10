@@ -1,1 +1,1 @@
-document.write("Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)")
+document.write("Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)")

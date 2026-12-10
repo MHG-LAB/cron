@@ -1,1 +1,1 @@
-document.write("Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)")
+document.write("Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)")

@@ -1,1 +1,1 @@
-document.write("American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)")
+document.write("Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)")

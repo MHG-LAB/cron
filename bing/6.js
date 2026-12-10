@@ -1,1 +1,1 @@
-document.write("The historic city of Valletta, Malta (© RudyBalasko/Getty Images)")
+document.write("Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)")

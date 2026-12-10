@@ -1,1 +1,1 @@
-document.write("Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)")
+document.write("Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)")
