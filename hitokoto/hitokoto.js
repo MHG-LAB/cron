@@ -1,1 +1,1 @@
-document.write('不约，不约，叔叔我们不约~')
+document.write('Too many requests. Please refer to https://www.jsdelivr.com/terms/acceptable-use-policy-jsdelivr-net for more information or contact d@jsdelivr.com.')
