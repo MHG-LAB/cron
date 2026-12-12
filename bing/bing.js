@@ -1,1 +1,1 @@
-document.write("Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)")
+document.write("Poinsettia plant (© egiadone/Getty Images)")

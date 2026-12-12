@@ -1,1 +1,1 @@
-document.write("Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)")
+document.write("Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)")

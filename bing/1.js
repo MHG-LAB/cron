@@ -1,1 +1,1 @@
-document.write("Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)")
+document.write("Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)")
