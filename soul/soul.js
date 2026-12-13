@@ -1,1 +1,1 @@
-document.write('你在最好的年纪里遇不到任何人')
+document.write('努力不一定成功，但是不努力一定很轻松')
