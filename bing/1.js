@@ -1,1 +1,1 @@
-document.write("Poinsettia plant (© egiadone/Getty Images)")
+document.write("Icelandic horses at sunset (© Jude Limage/Getty Images)")
