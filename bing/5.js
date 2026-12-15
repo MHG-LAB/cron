@@ -1,1 +1,1 @@
-document.write("Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)")
+document.write("Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)")
