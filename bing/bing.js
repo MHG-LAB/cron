@@ -1,1 +1,1 @@
-document.write("Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)")
+document.write("First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)")
