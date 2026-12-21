@@ -1,1 +1,1 @@
-document.write("Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)")
+document.write("Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)")

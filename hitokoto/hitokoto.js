@@ -1,1 +1,1 @@
-document.write('拥有梦想也没有用,如果无法实现,还不如普普通通活着。')
+document.write('Too many requests. Please refer to https://www.jsdelivr.com/terms/acceptable-use-policy-jsdelivr-net for more information or contact d@jsdelivr.com.')
