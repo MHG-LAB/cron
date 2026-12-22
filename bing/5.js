@@ -1,1 +1,1 @@
-document.write("Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)")
+document.write("Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)")
