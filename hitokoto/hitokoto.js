@@ -1,1 +1,1 @@
-document.write('Too many requests. Please refer to https://www.jsdelivr.com/terms/acceptable-use-policy-jsdelivr-net for more information or contact d@jsdelivr.com.')
+document.write('能轻松地说出“我在努力”这种话，就是还在放纵自己的证据，这样根本不能算是在努力。')
