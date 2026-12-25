@@ -1,1 +1,1 @@
-document.write("First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)")
+document.write("Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)")
