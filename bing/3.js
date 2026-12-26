@@ -1,1 +1,1 @@
-document.write("The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)")
+document.write("Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)")

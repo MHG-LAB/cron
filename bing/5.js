@@ -1,1 +1,1 @@
-document.write("Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)")
+document.write("Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)")

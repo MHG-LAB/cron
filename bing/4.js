@@ -1,1 +1,1 @@
-document.write("Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)")
+document.write("The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)")
