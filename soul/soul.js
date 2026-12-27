@@ -1,1 +1,1 @@
-document.write('我泼出去的水，盆都可以不要')
+document.write('不要总对人掏心掏肺，有的人不吃内脏。')

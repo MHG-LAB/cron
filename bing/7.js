@@ -1,1 +1,1 @@
-document.write("Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)")
+document.write("Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)")

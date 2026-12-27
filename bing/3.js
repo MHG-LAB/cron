@@ -1,1 +1,1 @@
-document.write("Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)")
+document.write("The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)")
