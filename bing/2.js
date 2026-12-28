@@ -1,1 +1,1 @@
-document.write("Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)")
+document.write("Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)")

@@ -1,1 +1,1 @@
-document.write("The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)")
+document.write("Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)")
