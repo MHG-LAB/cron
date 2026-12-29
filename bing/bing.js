@@ -1,1 +1,1 @@
-document.write("Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)")
+document.write("Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)")
