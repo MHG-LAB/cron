@@ -1,1 +1,1 @@
-document.write("Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)")
+document.write("Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)")
