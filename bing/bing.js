@@ -1,1 +1,1 @@
-document.write("Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)")
+document.write("Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)")

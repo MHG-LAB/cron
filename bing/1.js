@@ -1,1 +1,1 @@
-document.write("Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)")
+document.write("Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)")
