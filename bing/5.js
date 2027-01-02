@@ -1,1 +1,1 @@
-document.write("Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)")
+document.write("Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)")

@@ -1,1 +1,1 @@
-document.write("Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)")
+document.write("Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)")

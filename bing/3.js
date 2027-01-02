@@ -1,1 +1,1 @@
-document.write("Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)")
+document.write("Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)")

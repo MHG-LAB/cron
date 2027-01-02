@@ -1,1 +1,1 @@
-document.write('春节假期，从跳过早午餐开始。')
+document.write('问君能有几多愁，恰似一群太监上青楼。')
